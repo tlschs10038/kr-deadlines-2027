@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KR Deadlines 2027">
+  <rect x="4" y="7" width="56" height="52" rx="13" fill="#14283d"/>
+  <path d="M4 20a13 13 0 0 1 13-13h30a13 13 0 0 1 13 13v5H4v-5Z" fill="#d95f3b"/>
+  <rect x="16" y="3" width="6" height="13" rx="3" fill="#f5f1e8"/>
+  <rect x="42" y="3" width="6" height="13" rx="3" fill="#f5f1e8"/>
+  <text x="32" y="49" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="23" font-weight="800" fill="#f5f1e8">27</text>
+</svg>

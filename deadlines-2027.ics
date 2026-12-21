@@ -1,0 +1,1691 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tlschs10038//KR Deadlines 2027//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:대한민국 2027 세무·4대보험·지방세 마감 캘린
+ 더
+X-WR-CALDESC:2027년 연말정산·종합소득세·부가세·지방세·4
+ 대보험·공휴일 마감 일정. 참고용이며 최종 기한은 공
+ 식 기관 공고를 확인하세요.
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:P1W
+X-PUBLISHED-TTL:P1W
+BEGIN:VEVENT
+UID:holiday-01.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[공휴일] 신정
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-01.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2026년 12월분 국민연금·건강보험·고용보험·산재보험
+ 료를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 
+ 참고\n비고: 10일이 일요일이어서 1월 11일(월)로 순연됩
+ 니다.\n공식 출처: 사회보험통합징수포털 납부 안내 — h
+ ttps://si4n.nhis.or.kr/popup/notiPopup.html\n안내: 참고용이며 최
+ 종 기한은 국세청·지자체 공고 기준입니다.\n전체 일정:
+  https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ye-company-roster.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[연말정산] 연말정산 일괄제공 근로자 명단 등록 
+ 마감
+DESCRIPTION:분류: 연말정산\n대상: 일괄제공 서비스를 이용
+ 하는 회사 담당자\n할 일: 홈택스에서 2027년 연말정산 대
+ 상 근로자 전체 명단을 등록하세요.\n검증 상태: 공식 확
+ 정\n비고: 등록·수정 가능 기한이며 일용근로자는 제외
+ 됩니다.\n공식 출처: 국세청 보도참고자료 (2026.12.2.) — h
+ ttps://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=
+ 1356610\n공식 출처: 국세청 연말정산 안내 (2026.12.16.) — ht
+ tps://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1
+ 356780\n안내: 참고용이며 최종 기한은 국세청·지자체 공
+ 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
+ lines-2027/
+CATEGORIES:연말정산
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nt
+ tSn=1356610
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 연말정산 일괄제공 근로자 명단 등
+ 록 마감
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ye-simplified-open.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[연말정산] 연말정산 간소화 서비스 개통
+DESCRIPTION:분류: 연말정산\n대상: 근로소득자·부양가족\n
+ 할 일: 홈택스·손택스에서 공제자료 46종을 조회하고 내
+ 려받으세요.\n검증 상태: 공식 확정\n비고: 국민성장펀드
+  납입액 등 공제자료 46종을 제공합니다.\n공식 출처: 국
+ 세청 연말정산 안내 (2026.12.16.) — https://www.nts.go.kr/nts/na/
+ ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356780\n안내: 참고용
+ 이며 최종 기한은 국세청·지자체 공고 기준입니다.\n전
+ 체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:연말정산
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nt
+ tSn=1356780
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 연말정산 간소화 서비스 개통
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ye-medical-center.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:[연말정산] 조회되지 않는 의료비 신고센터 운영
+DESCRIPTION:분류: 연말정산\n대상: 간소화 자료에 의료비가 
+ 누락된 근로자\n할 일: 3일간 국세청 의료비 신고센터에 
+ 누락·오류 의료비를 신고하세요.\n검증 상태: 공식 확정
+ \n비고: 1월 15일부터 17일까지 운영합니다.\n공식 출처: 
+ 국세청 연말정산 안내 (2026.12.16.) — https://www.nts.go.kr/nts/
+ na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356780\n안내: 참고
+ 용이며 최종 기한은 국세청·지자체 공고 기준입니다.\n
+ 전체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:연말정산
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nt
+ tSn=1356780
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 조회되지 않는 의료비 신고센터 운
+ 영
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ye-consent-deadline.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:[연말정산] 간소화자료 일괄제공 동의 마감
+DESCRIPTION:분류: 연말정산\n대상: 회사 일괄제공을 이용하
+ 는 근로자·부양가족\n할 일: 홈택스·손택스에서 일괄제
+ 공에 동의하세요. 부양가족 자료도 이날까지 동의해야 
+ 함께 전송됩니다.\n검증 상태: 공식 확정\n비고: 동의 기
+ 간은 2026년 12월 1일부터 2027년 1월 19일까지입니다.\n공식
+  출처: 국세청 보도참고자료 (2026.12.2.) — https://www.nts.go.
+ kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356610\n공식 
+ 출처: 국세청 연말정산 안내 (2026.12.16.) — https://www.nts.go
+ .kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356780\n안내: 
+ 참고용이며 최종 기한은 국세청·지자체 공고 기준입니
+ 다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:연말정산
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nt
+ tSn=1356610
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 간소화자료 일괄제공 동의 마감
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ye-data-provided.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[연말정산] 일괄제공 자료 회사 제공 시작
+DESCRIPTION:분류: 연말정산\n대상: 일괄제공 서비스를 이용
+ 하는 회사 담당자\n할 일: 국세청이 간소화 자료를 회사
+ 에 제공합니다. 파일 생성이 오래 걸리면 1월 22일까지 
+ 늦어질 수 있습니다.\n검증 상태: 공식 확정\n비고: 세무
+ 대리인에게 위임한 경우 위임받은 대리인에게 제공됩니
+ 다.\n공식 출처: 국세청 보도참고자료 (2026.12.2.) — https:/
+ /www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=135661
+ 0\n안내: 참고용이며 최종 기한은 국세청·지자체 공고 
+ 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadline
+ s-2027/
+CATEGORIES:연말정산
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nt
+ tSn=1356610
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 일괄제공 자료 회사 제공 시작
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vat-2026-q2.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:[부가세] 2026년 2기 부가가치세 확정신고·납부
+DESCRIPTION:분류: 부가세\n대상: 일반과세자(개인·법인)\n할
+  일: 2026년 7~12월분 부가세를 확정신고하고 납부하세요. 
+ 법인은 10~12월분이 대상입니다.\n검증 상태: 공식 확정\n
+ 비고: 과세기간 종료 후 25일 이내 신고·납부합니다.\n공
+ 식 출처: 국세청 2027년 1월 세무일정 — https://www.nts.go.kr/
+ nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=01&taxYear=2027\n공식 
+ 출처: 국세청 부가가치세 개요 — https://www.nts.go.kr/nts/cm/
+ cntnts/cntntsView.do?cntntsId=7694\n안내: 참고용이며 최종 기한
+ 은 국세청·지자체 공고 기준입니다.\n전체 일정: https://t
+ lschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:부가세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =01&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2026년 2기 부가가치세 확정신고·납
+ 부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vat-2026-simplified.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:[부가세] 간이과세자 2026년 연간 부가가치세 확정
+ 신고·납부
+DESCRIPTION:분류: 부가세\n대상: 간이과세자\n할 일: 2026년 1~
+ 12월분 부가세를 신고·납부하세요.\n검증 상태: 공식 확
+ 정\n비고: 7월 1일 기준 과세유형 전환자 등 예외 대상은 
+ 별도 기한을 확인하세요.\n공식 출처: 국세청 2027년 1월 
+ 세무일정 — https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=1
+ 35747&taxMonth=01&taxYear=2027\n공식 출처: 국세청 부가가치세 
+ 개요 — https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7694
+ \n안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
+ 준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
+ 027/
+CATEGORIES:부가세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =01&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 간이과세자 2026년 연간 부가가치세 
+ 확정신고·납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:local-car-annual-jan.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270202
+SUMMARY:[지방세] 자동차세 1월 연납 신고·납부
+DESCRIPTION:분류: 지방세\n대상: 자동차 소유자 중 연세액 
+ 일시납 희망자\n할 일: 위택스·시군구에서 2027년 연세액
+ 을 한꺼번에 신고·납부하세요.\n검증 상태: 매년 통례 
+ 참고\n비고: 법정 납기 1월 31일(일)이 다음 날 2월 1일(월)
+ 로 순연됩니다. 공제율·접수 방식은 지자체 안내를 확
+ 인하세요.\n공식 출처: 위택스 지방세 일정 안내 — https:
+ //wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처: 지방세법 제128조
+  — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=012800&lsNm=%EC%A7%80%EB
+ %B0%A9%EC%84%B8%EB%B2%95&mode=11\n공식 출처: 지방세기본법 제24
+ 조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=002400&lsNm=%EC%A7%80
+ %EB%B0%A9%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95&mode=11\n안내: 참고용
+ 이며 최종 기한은 국세청·지자체 공고 기준입니다.\n전
+ 체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 자동차세 1월 연납 신고·납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:it-midpayment-installment-2026.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[종합소득세] 2026년 귀속 소득세 중간예납분 분납
+DESCRIPTION:분류: 종합소득세\n대상: 2026년 중간예납 세액을
+  분납 신청한 사업자\n할 일: 분납 신청한 중간예납 세액
+ 의 나머지를 기한 내 납부하세요.\n검증 상태: 공식 확정
+ \n비고: 2026년 1~6월분 중간예납분이며 1월 31일(일)에서 2
+ 월 1일(월)로 순연된 일정입니다.\n공식 출처: 국세청 2027
+ 년 2월 세무일정 — https://www.nts.go.kr/nts/ad/taxSchdul/selectLis
+ t.do?mi=135747&taxMonth=02&taxYear=2027\n안내: 참고용이며 최종 
+ 기한은 국세청·지자체 공고 기준입니다.\n전체 일정: htt
+ ps://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:종합소득세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =02&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2026년 귀속 소득세 중간예납분 분납
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-02.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[공휴일] 설날 연휴
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-03.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:[공휴일] 설날
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-04.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:[공휴일] 설날 연휴
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-05.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:[공휴일] 대체공휴일 (설날)
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 대체공휴일입니다. 관공서·금융기관 휴무와 세
+ 무 기한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027
+ 년 월력요항 기준이며 임시공휴일은 반영하지 않았습니
+ 다.\n공식 출처: 우주항공청 「2027년 월력요항」 보도자
+ 료 (2026.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_0
+ 1_04/view.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:vat-2026-exempt-status.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:[부가세] 2026년 귀속 면세사업자 사업장 현황신고
+DESCRIPTION:분류: 부가세\n대상: 부가가치세 면세사업자\n할
+  일: 홈택스에서 2026년 사업장 현황을 신고하세요.\n검증
+  상태: 공식 확정\n비고: 면세사업자만 대상이며 일반과
+ 세자·간이과세자는 해당하지 않습니다.\n공식 출처: 국
+ 세청 2027년 2월 세무일정 — https://www.nts.go.kr/nts/ad/taxSchdu
+ l/selectList.do?mi=135747&taxMonth=02&taxYear=2027\n안내: 참고용이
+ 며 최종 기한은 국세청·지자체 공고 기준입니다.\n전체 
+ 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:부가세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =02&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2026년 귀속 면세사업자 사업장 현황
+ 신고
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-02.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 1월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 매월 10일이 납부기한이며\, 토요일·공휴일이
+ 면 다음 영업일까지 납부합니다.\n공식 출처: 사회보험
+ 통합징수포털 납부 안내 — https://si4n.nhis.or.kr/popup/notiPop
+ up.html\n안내: 참고용이며 최종 기한은 국세청·지자체 공
+ 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
+ lines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-06.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[공휴일] 삼일절
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:ye-payment-statement.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:[연말정산] 근로·퇴직·연금계좌·사업·종교인소
+ 득 지급명세서 제출 마감
+DESCRIPTION:분류: 연말정산\n대상: 원천징수의무자(회사·사
+ 업자)\n할 일: 홈택스에서 2026년 귀속 소득별 지급명세서
+ 를 제출하세요.\n검증 상태: 공식 확정\n비고: 이자·배당
+ ·연금·기타소득 지급명세서는 3월 2일이 기한입니다.\n
+ 공식 출처: 국세청 2027년 3월 세무일정 — https://www.nts.go.
+ kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=03&taxYear=2027\n공
+ 식 출처: 국세청 연말정산 안내 (2026.12.16.) — https://www.nt
+ s.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356780\n안
+ 내: 참고용이며 최종 기한은 국세청·지자체 공고 기준
+ 입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2027
+ /
+CATEGORIES:연말정산
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =03&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 근로·퇴직·연금계좌·사업·종교인
+ 소득 지급명세서 제출 마감
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ye-refund-claim.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:[연말정산] 2026년 연말정산 환급신청 마감
+DESCRIPTION:분류: 연말정산\n대상: 반기별 납부자 등 연말정
+ 산 환급신청 대상\n할 일: 국세청 2027년 세무일정에 따른
+  연말정산 환급신청을 기한 내 마치세요.\n검증 상태: 공
+ 식 확정\n비고: 2026년 연말정산분 기준입니다.\n공식 출
+ 처: 국세청 2027년 3월 세무일정 — https://www.nts.go.kr/nts/ad/
+ taxSchdul/selectList.do?mi=135747&taxMonth=03&taxYear=2027\n안내: 참고
+ 용이며 최종 기한은 국세청·지자체 공고 기준입니다.\n
+ 전체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:연말정산
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =03&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2026년 연말정산 환급신청 마감
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-03.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 2월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 매월 10일이 납부기한이며\, 토요일·공휴일이
+ 면 다음 영업일까지 납부합니다.\n공식 출처: 사회보험
+ 통합징수포털 납부 안내 — https://si4n.nhis.or.kr/popup/notiPop
+ up.html\n안내: 참고용이며 최종 기한은 국세청·지자체 공
+ 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
+ lines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-employer-wage-report.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:[사회보험] 고용·산재보험 보수총액 신고
+DESCRIPTION:분류: 사회보험\n대상: 근로자를 둔 사업주(건설
+ ·벌목업 등 별도 제외)\n할 일: 근로복지공단 토탈서비
+ 스에서 2026년 근로자별 보수총액을 신고하세요.\n검증 
+ 상태: 공식 확정\n비고: 2027년부터 월별 신고로 전환되지
+ 만 2026년분은 3월 15일까지 연간 신고합니다.\n공식 출처:
+  고용보험 및 산재보험의 보험료징수 등에 관한 법률 부
+ 칙 제2조 — https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=284441\n
+ 안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
+ 준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
+ 027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=284441
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 고용·산재보험 보수총액 신고
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-health-wage-report.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[사회보험] 직장가입자 건강보험 보수총액 통보
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2026년 보수총액과 근무월수를 공단에 통보하세요. 근로
+ 소득 간이지급명세서 제출로 갈음될 수 있습니다.\n검증
+  상태: 공식 확정\n비고: 2026년 10월 시행령 개정으로 통
+ 보 기한이 3월 31일로 변경되었습니다.\n공식 출처: 국민
+ 건강보험법 시행령 제35조 — https://www.law.go.kr/lsLinkCommonI
+ nfo.do?lsJoLnkSeq=1031690941\n공식 출처: 국민건강보험 보수총
+ 액 신고 안내 — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do
+ ?articleNo=10946882&mode=view\n안내: 참고용이며 최종 기한은 
+ 국세청·지자체 공고 기준입니다.\n전체 일정: https://tlsch
+ s10038.github.io/kr-deadlines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031690941
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 직장가입자 건강보험 보수총액 통보
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ye-refund-payment.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:[연말정산] 연말정산 환급금 지급 법정 기한
+DESCRIPTION:분류: 연말정산\n대상: 2026년 귀속 연말정산 환
+ 급 대상 근로자\n할 일: 회사가 환급금을 지급해야 하는 
+ 법정 기한입니다. 미지급 시 회사에 확인하세요.\n검증 
+ 상태: 공식 확정\n비고: 국세청이 안내한 2027년 연말정산
+  주요 일정 기준입니다.\n공식 출처: 국세청 연말정산 안
+ 내 (2026.12.16.) — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bb
+ sId=1028&mi=2201&nttSn=1356780\n안내: 참고용이며 최종 기한은 
+ 국세청·지자체 공고 기준입니다.\n전체 일정: https://tlsch
+ s10038.github.io/kr-deadlines-2027/
+CATEGORIES:연말정산
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nt
+ tSn=1356780
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 연말정산 환급금 지급 법정 기한
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-04.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 3월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 10일이 토요일이어서 4월 12일(월)로 순연됩니
+ 다.\n공식 출처: 사회보험통합징수포털 납부 안내 — http
+ s://si4n.nhis.or.kr/popup/notiPopup.html\n안내: 참고용이며 최종 
+ 기한은 국세청·지자체 공고 기준입니다.\n전체 일정: htt
+ ps://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vat-2027-q1-pre.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:[부가세] 2027년 1기 부가가치세 예정신고·납부
+DESCRIPTION:분류: 부가세\n대상: 법인사업자·예정신고 대상
+ \n할 일: 2027년 1~3월분 예정신고·납부를 하세요. 개인 일
+ 반과세자는 예정고지 고지서를 확인하세요.\n검증 상태:
+  공식 확정\n비고: 4월 25일(일)에서 4월 26일(월)로 순연된
+  일정입니다.\n공식 출처: 국세청 2027년 4월 세무일정 — 
+ https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=04
+ &taxYear=2027\n공식 출처: 국세청 부가가치세 개요 — https:/
+ /www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7694\n안내: 참고
+ 용이며 최종 기한은 국세청·지자체 공고 기준입니다.\n
+ 전체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:부가세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =04&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2027년 1기 부가가치세 예정신고·납
+ 부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-07.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[공휴일] 노동절
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-08.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:[공휴일] 대체공휴일 (노동절)
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 대체공휴일입니다. 관공서·금융기관 휴무와 세
+ 무 기한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027
+ 년 월력요항 기준이며 임시공휴일은 반영하지 않았습니
+ 다.\n공식 출처: 우주항공청 「2027년 월력요항」 보도자
+ 료 (2026.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_0
+ 1_04/view.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-09.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:[공휴일] 어린이날
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-05.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 4월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 매월 10일이 납부기한이며\, 토요일·공휴일이
+ 면 다음 영업일까지 납부합니다.\n공식 출처: 사회보험
+ 통합징수포털 납부 안내 — https://si4n.nhis.or.kr/popup/notiPop
+ up.html\n안내: 참고용이며 최종 기한은 국세청·지자체 공
+ 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
+ lines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-10.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:[공휴일] 부처님오신날
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:it-final-return.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270601
+SUMMARY:[종합소득세] 2026년 귀속 종합소득세 확정신고·납
+ 부
+DESCRIPTION:분류: 종합소득세\n대상: 개인사업자·프리랜서
+ ·임대소득자 등 종합소득세 신고 대상\n할 일: 홈택스·
+ 손택스에서 신고하고 납부하세요. 개인지방소득세는 위
+ 택스에서 별도 신고·납부합니다.\n검증 상태: 공식 확정
+ \n비고: 신고기간은 5월 1일부터 5월 31일까지입니다.\n공
+ 식 출처: 국세청 2027년 5월 세무일정 — https://www.nts.go.kr/
+ nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=05&taxYear=2027\n공식 
+ 출처: 국세기본법 제5조 기한의 특례 — https://www.law.go.kr
+ /LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031283871\n안내: 참고용이며 
+ 최종 기한은 국세청·지자체 공고 기준입니다.\n전체 일
+ 정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:종합소득세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =05&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2026년 귀속 종합소득세 확정신고·납
+ 부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:local-income-tax-final.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270601
+SUMMARY:[지방세] 개인지방소득세(종합소득세분) 확정신고
+ ·납부
+DESCRIPTION:분류: 지방세\n대상: 종합소득세 확정신고 대상 
+ 거주자\n할 일: 홈택스 종합소득세 신고 후 위택스로 이
+ 어서 개인지방소득세를 별도 신고·납부하세요.\n검증 
+ 상태: 매년 통례 참고\n비고: 종합소득세 신고만으로 개
+ 인지방소득세 신고가 완료되는 것은 아닙니다.\n공식 출
+ 처: 위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J03
+ 0104M01.do\n공식 출처: 지방세법 제95조 — https://www.law.go.kr
+ /LSW/lsLinkProc.do?joNo=009500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&m
+ ode=11\n안내: 참고용이며 최종 기한은 국세청·지자체 공
+ 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
+ lines-2027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 개인지방소득세(종합소득세분) 확정
+ 신고·납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-nps-income-report.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[사회보험] 국민연금 소득총액 신고
+DESCRIPTION:분류: 사회보험\n대상: 개인사업장 사용자 등 소
+ 득총액 신고 대상\n할 일: 2026년 근로자별 소득총액과 근
+ 무일수를 국민연금공단에 신고하세요.\n검증 상태: 공식
+  확정\n비고: 국세청에 근로소득 지급명세서를 제출한 
+ 근로자는 별도 신고가 필요하지 않을 수 있습니다.\n공
+ 식 출처: 국민연금공단 소득총액신고서 안내 — https://ww
+ w.nps.or.kr/pnsinfo/databbs/getOHAF0279M1.do?menuId=MN24000998&tmpltDataSn
+ =294\n안내: 참고용이며 최종 기한은 국세청·지자체 공고
+  기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlin
+ es-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nps.or.kr/pnsinfo/databbs/getOHAF0279M1.do?menuId=MN2400099
+ 8&tmpltDataSn=294
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 국민연금 소득총액 신고
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-11.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:[공휴일] 현충일
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-06.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 5월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 매월 10일이 납부기한이며\, 토요일·공휴일이
+ 면 다음 영업일까지 납부합니다.\n공식 출처: 사회보험
+ 통합징수포털 납부 안내 — https://si4n.nhis.or.kr/popup/notiPop
+ up.html\n안내: 참고용이며 최종 기한은 국세청·지자체 공
+ 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
+ lines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:it-honest-return.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:[종합소득세] 성실신고확인대상 사업자 종합소득
+ 세 확정신고·납부
+DESCRIPTION:분류: 종합소득세\n대상: 성실신고확인대상 개
+ 인사업자\n할 일: 세무대리인의 성실신고확인서를 첨부
+ 해 6월 30일까지 신고·납부하세요.\n검증 상태: 공식 확
+ 정\n비고: 일반 종합소득세 신고기한보다 한 달 늦습니
+ 다.\n공식 출처: 국세청 2027년 6월 세무일정 — https://www.n
+ ts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=06&taxYear=2027
+ \n안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
+ 준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
+ 027/
+CATEGORIES:종합소득세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =06&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 성실신고확인대상 사업자 종합소득
+ 세 확정신고·납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:local-income-tax-honest.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:[지방세] 성실신고확인대상자 개인지방소득세 확
+ 정신고·납부
+DESCRIPTION:분류: 지방세\n대상: 성실신고확인대상 개인사
+ 업자\n할 일: 종합소득세 신고기한에 맞춰 개인지방소득
+ 세도 신고·납부하세요.\n검증 상태: 매년 통례 참고\n비
+ 고: 지자체별 신고 안내를 함께 확인하세요.\n공식 출처:
+  위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104
+ M01.do\n공식 출처: 지방세법 제95조 — https://www.law.go.kr/LSW
+ /lsLinkProc.do?joNo=009500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=
+ 11\n안내: 참고용이며 최종 기한은 국세청·지자체 공고 
+ 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadline
+ s-2027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 성실신고확인대상자 개인지방소득
+ 세 확정신고·납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:local-car-1st.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270701
+SUMMARY:[지방세] 자동차세 1기분 납부
+DESCRIPTION:분류: 지방세\n대상: 6월 1일 기준 자동차 소유자
+ \n할 일: 지자체 고지서로 1기분 자동차세를 납부하세요.
+ \n검증 상태: 매년 통례 참고\n비고: 연세액이 10만 원 이
+ 하이면 1기분에 전액 부과될 수 있습니다.\n공식 출처: 
+ 위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M
+ 01.do\n공식 출처: 지방세법 제128조 — https://www.law.go.kr/LSW
+ /lsLinkProc.do?joNo=012800&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=
+ 11\n안내: 참고용이며 최종 기한은 국세청·지자체 공고 
+ 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadline
+ s-2027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 자동차세 1기분 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-07.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 6월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 10일이 토요일이어서 7월 12일(월)로 순연됩니
+ 다.\n공식 출처: 사회보험통합징수포털 납부 안내 — http
+ s://si4n.nhis.or.kr/popup/notiPopup.html\n안내: 참고용이며 최종 
+ 기한은 국세청·지자체 공고 기준입니다.\n전체 일정: htt
+ ps://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-12.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:[공휴일] 제헌절
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-13.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:[공휴일] 대체공휴일 (제헌절)
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 대체공휴일입니다. 관공서·금융기관 휴무와 세
+ 무 기한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027
+ 년 월력요항 기준이며 임시공휴일은 반영하지 않았습니
+ 다.\n공식 출처: 우주항공청 「2027년 월력요항」 보도자
+ 료 (2026.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_0
+ 1_04/view.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:vat-2027-q1-final.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:[부가세] 2027년 1기 부가가치세 확정신고·납부
+DESCRIPTION:분류: 부가세\n대상: 개인 일반과세자·법인사업
+ 자·신고 대상 간이과세자\n할 일: 2027년 1~6월분 확정신
+ 고·납부를 하세요.\n검증 상태: 공식 확정\n비고: 7월 25
+ 일(일)에서 7월 26일(월)로 순연된 일정입니다.\n공식 출
+ 처: 국세청 2027년 7월 세무일정 — https://www.nts.go.kr/nts/ad/
+ taxSchdul/selectList.do?mi=135747&taxMonth=07&taxYear=2027\n공식 출처:
+  국세청 부가가치세 개요 — https://www.nts.go.kr/nts/cm/cntnts/
+ cntntsView.do?cntntsId=7694\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:부가세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =07&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2027년 1기 부가가치세 확정신고·납
+ 부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:local-property-1st.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270803
+SUMMARY:[지방세] 재산세 1기분(주택 1/2·건축물·항공기·선
+ 박) 납부
+DESCRIPTION:분류: 지방세\n대상: 6월 1일 기준 주택·건축물·
+ 항공기·선박 소유자\n할 일: 지자체 고지서로 1기분 재
+ 산세를 납부하세요.\n검증 상태: 매년 통례 참고\n비고: 
+ 법정 납기 7월 31일(토)이 8월 2일(월)로 순연됩니다. 주택
+  세액이 20만 원 이하면 조례에 따라 7월에 일괄 부과될 
+ 수 있습니다.\n공식 출처: 위택스 지방세 일정 안내 — ht
+ tps://wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처: 지방세법 제11
+ 5조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=011500&lsNm=%EC%A7%8
+ 0%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n공식 출처: 지방세기본법 
+ 제24조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=002400&lsNm=%EC%
+ A7%80%EB%B0%A9%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95&mode=11\n안내: 참고
+ 용이며 최종 기한은 국세청·지자체 공고 기준입니다.\n
+ 전체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 재산세 1기분(주택 1/2·건축물·항공
+ 기·선박) 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:it-installment-may.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:[종합소득세] 종합소득세 확정신고분 분납(5월 신
+ 고분)
+DESCRIPTION:분류: 종합소득세\n대상: 5월에 신고하며 분납을
+  신청한 납세자\n할 일: 분납 신청한 세액을 기한 내 납
+ 부하세요.\n검증 상태: 공식 확정\n비고: 7월 31일(토)에서
+  8월 2일(월)로 순연된 일정입니다.\n공식 출처: 국세청 20
+ 27년 8월 세무일정 — https://www.nts.go.kr/nts/ad/taxSchdul/selectL
+ ist.do?mi=135747&taxMonth=08&taxYear=2027\n안내: 참고용이며 최종 
+ 기한은 국세청·지자체 공고 기준입니다.\n전체 일정: htt
+ ps://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:종합소득세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =08&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 종합소득세 확정신고분 분납(5월 신
+ 고분)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-08.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 7월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 매월 10일이 납부기한이며\, 토요일·공휴일이
+ 면 다음 영업일까지 납부합니다.\n공식 출처: 사회보험
+ 통합징수포털 납부 안내 — https://si4n.nhis.or.kr/popup/notiPop
+ up.html\n안내: 참고용이며 최종 기한은 국세청·지자체 공
+ 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
+ lines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-14.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:[공휴일] 광복절
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-15.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:[공휴일] 대체공휴일 (광복절)
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 대체공휴일입니다. 관공서·금융기관 휴무와 세
+ 무 기한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027
+ 년 월력요항 기준이며 임시공휴일은 반영하지 않았습니
+ 다.\n공식 출처: 우주항공청 「2027년 월력요항」 보도자
+ 료 (2026.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_0
+ 1_04/view.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:local-resident-business.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270901
+SUMMARY:[지방세] 주민세 사업소분 신고·납부
+DESCRIPTION:분류: 지방세\n대상: 7월 1일 기준 사업소를 둔 
+ 개인·법인 사업자\n할 일: 위택스·지자체에서 사업소분
+  주민세를 신고·납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 지자체가 보낸 납부서대로 기한 안에 내면 신
+ 고한 것으로 봅니다.\n공식 출처: 위택스 지방세 일정 안
+ 내 — https://wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처: 지방
+ 세법 제83조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=008300&ls
+ Nm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n안내: 참고용이며 
+ 최종 기한은 국세청·지자체 공고 기준입니다.\n전체 일
+ 정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 주민세 사업소분 신고·납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:local-resident-individual.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270901
+SUMMARY:[지방세] 주민세 개인분 납부
+DESCRIPTION:분류: 지방세\n대상: 7월 1일 기준 지자체에 주소
+ 를 둔 개인(세대주 등)\n할 일: 지자체 고지서로 주민세
+ 를 납부하세요.\n검증 상태: 매년 통례 참고\n비고: 지방
+ 교육세가 함께 부과됩니다.\n공식 출처: 위택스 지방세 
+ 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처
+ : 지방세법 제79조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=0
+ 07900&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n안내: 참고용
+ 이며 최종 기한은 국세청·지자체 공고 기준입니다.\n전
+ 체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 주민세 개인분 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:it-installment-honest.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:[종합소득세] 종합소득세 확정신고분 분납(성실신
+ 고확인서 제출자)
+DESCRIPTION:분류: 종합소득세\n대상: 성실신고확인서를 제
+ 출하고 분납을 신청한 사업자\n할 일: 분납 신청한 세액
+ 을 8월 31일까지 납부하세요.\n검증 상태: 공식 확정\n비
+ 고: 성실신고확인대상자의 분납 기한입니다.\n공식 출처
+ : 국세청 2027년 8월 세무일정 — https://www.nts.go.kr/nts/ad/tax
+ Schdul/selectList.do?mi=135747&taxMonth=08&taxYear=2027\n안내: 참고용
+ 이며 최종 기한은 국세청·지자체 공고 기준입니다.\n전
+ 체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
+CATEGORIES:종합소득세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =08&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 종합소득세 확정신고분 분납(성실신
+ 고확인서 제출자)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-09.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 8월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 매월 10일이 납부기한이며\, 토요일·공휴일이
+ 면 다음 영업일까지 납부합니다.\n공식 출처: 사회보험
+ 통합징수포털 납부 안내 — https://si4n.nhis.or.kr/popup/notiPop
+ up.html\n안내: 참고용이며 최종 기한은 국세청·지자체 공
+ 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
+ lines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-16.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:[공휴일] 추석 연휴
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-17.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:[공휴일] 추석
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-18.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:[공휴일] 추석 연휴
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:local-property-2nd.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20271001
+SUMMARY:[지방세] 재산세 2기분(주택 1/2·토지) 납부
+DESCRIPTION:분류: 지방세\n대상: 6월 1일 기준 주택·토지 소
+ 유자\n할 일: 지자체 고지서로 2기분 재산세를 납부하세
+ 요.\n검증 상태: 매년 통례 참고\n비고: 주택은 연세액의 
+ 나머지 1/2\, 토지는 전액을 납부합니다.\n공식 출처: 위
+ 택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M01.
+ do\n공식 출처: 지방세법 제115조 — https://www.law.go.kr/LSW/ls
+ LinkProc.do?joNo=011500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\
+ n안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
+ 준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
+ 027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 재산세 2기분(주택 1/2·토지) 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-19.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:[공휴일] 개천절
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-20.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:[공휴일] 대체공휴일 (개천절)
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 대체공휴일입니다. 관공서·금융기관 휴무와 세
+ 무 기한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027
+ 년 월력요항 기준이며 임시공휴일은 반영하지 않았습니
+ 다.\n공식 출처: 우주항공청 「2027년 월력요항」 보도자
+ 료 (2026.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_0
+ 1_04/view.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-21.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:[공휴일] 한글날
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-22.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:[공휴일] 대체공휴일 (한글날)
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 대체공휴일입니다. 관공서·금융기관 휴무와 세
+ 무 기한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027
+ 년 월력요항 기준이며 임시공휴일은 반영하지 않았습니
+ 다.\n공식 출처: 우주항공청 「2027년 월력요항」 보도자
+ 료 (2026.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_0
+ 1_04/view.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-10.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 9월분 국민연금·건강보험·고용보험·산재보험료
+ 를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 참
+ 고\n비고: 10일이 일요일이고 11일이 대체공휴일이어서 10
+ 월 12일(화)로 순연됩니다.\n공식 출처: 사회보험통합징
+ 수포털 납부 안내 — https://si4n.nhis.or.kr/popup/notiPopup.html\n
+ 안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
+ 준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
+ 027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vat-2027-q2-pre.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:[부가세] 2027년 2기 부가가치세 예정신고·납부
+DESCRIPTION:분류: 부가세\n대상: 법인사업자·예정신고 대상
+ \n할 일: 2027년 7~9월분 예정신고·납부를 하세요. 개인 일
+ 반과세자는 예정고지 고지서를 확인하세요.\n검증 상태:
+  공식 확정\n비고: 10월 25일은 월요일입니다.\n공식 출처:
+  국세청 2027년 10월 세무일정 — https://www.nts.go.kr/nts/ad/tax
+ Schdul/selectList.do?mi=135747&taxMonth=10&taxYear=2027\n공식 출처: 
+ 국세청 부가가치세 개요 — https://www.nts.go.kr/nts/cm/cntnts/c
+ ntntsView.do?cntntsId=7694\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:부가세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =10&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2027년 2기 부가가치세 예정신고·납
+ 부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-11.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 10월분 국민연금·건강보험·고용보험·산재보험
+ 료를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 
+ 참고\n비고: 매월 10일이 납부기한이며\, 토요일·공휴일
+ 이면 다음 영업일까지 납부합니다.\n공식 출처: 사회보
+ 험통합징수포털 납부 안내 — https://si4n.nhis.or.kr/popup/noti
+ Popup.html\n안내: 참고용이며 최종 기한은 국세청·지자체 
+ 공고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-d
+ eadlines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:it-midpayment-2027.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:[종합소득세] 2027년 소득세 중간예납 납부·추계액 
+ 신고·납부
+DESCRIPTION:분류: 종합소득세\n대상: 종합소득세 신고 대상 
+ 개인사업자·프리랜서\n할 일: 직전 연도 기준 고지분은 
+ 납부하고\, 추계 신고 대상은 1~6월 실적을 신고·납부하
+ 세요.\n검증 상태: 공식 확정\n비고: 2027년 1월~6월분이 대
+ 상입니다.\n공식 출처: 국세청 2027년 11월 세무일정 — htt
+ ps://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=11&ta
+ xYear=2027\n안내: 참고용이며 최종 기한은 국세청·지자체 
+ 공고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-d
+ eadlines-2027/
+CATEGORIES:종합소득세
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth
+ =11&taxYear=2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 2027년 소득세 중간예납 납부·추계액
+  신고·납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-monthly-12.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:[사회보험] 사업장 4대보험료 납부
+DESCRIPTION:분류: 사회보험\n대상: 직원을 둔 사업장\n할 일:
+  2027년 11월분 국민연금·건강보험·고용보험·산재보험
+ 료를 통합고지서로 납부하세요.\n검증 상태: 매년 통례 
+ 참고\n비고: 매월 10일이 납부기한이며\, 토요일·공휴일
+ 이면 다음 영업일까지 납부합니다.\n공식 출처: 사회보
+ 험통합징수포털 납부 안내 — https://si4n.nhis.or.kr/popup/noti
+ Popup.html\n안내: 참고용이며 최종 기한은 국세청·지자체 
+ 공고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-d
+ eadlines-2027/
+CATEGORIES:사회보험
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://si4n.nhis.or.kr/popup/notiPopup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 사업장 4대보험료 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-23.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:[공휴일] 기독탄신일
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 공휴일입니다. 관공서·금융기관 휴무와 세무 기
+ 한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027년 월
+ 력요항 기준이며 임시공휴일은 반영하지 않았습니다.\n
+ 공식 출처: 우주항공청 「2027년 월력요항」 보도자료 (20
+ 26.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/vi
+ ew.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국세청·
+ 지자체 공고 기준입니다.\n전체 일정: https://tlschs10038.gith
+ ub.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-24.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:[공휴일] 대체공휴일 (기독탄신일)
+DESCRIPTION:분류: 공휴일\n대상: 관공서·은행·학교 이용자\
+ n할 일: 대체공휴일입니다. 관공서·금융기관 휴무와 세
+ 무 기한을 확인하세요.\n검증 상태: 공식 확정\n비고: 2027
+ 년 월력요항 기준이며 임시공휴일은 반영하지 않았습니
+ 다.\n공식 출처: 우주항공청 「2027년 월력요항」 보도자
+ 료 (2026.6.29.) — https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_0
+ 1_04/view.do?plcyBrfNo=431\n안내: 참고용이며 최종 기한은 국
+ 세청·지자체 공고 기준입니다.\n전체 일정: https://tlschs10
+ 038.github.io/kr-deadlines-2027/
+CATEGORIES:공휴일
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyB
+ rfNo=431
+END:VEVENT
+BEGIN:VEVENT
+UID:local-car-2nd.kr-deadlines-2027@tlschs10038.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20280101
+SUMMARY:[지방세] 자동차세 2기분 납부
+DESCRIPTION:분류: 지방세\n대상: 12월 1일 기준 자동차 소유
+ 자\n할 일: 지자체 고지서로 2기분 자동차세를 납부하세
+ 요.\n검증 상태: 매년 통례 참고\n비고: 1월에 연납했거나
+  1기분에 전액 낸 경우에는 다시 부과되지 않습니다.\n공
+ 식 출처: 위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/
+ loi/J030104M01.do\n공식 출처: 지방세법 제128조 — https://www.l
+ aw.go.kr/LSW/lsLinkProc.do?joNo=012800&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB
+ %B2%95&mode=11\n안내: 참고용이며 최종 기한은 국세청·지자
+ 체 공고 기준입니다.\n전체 일정: https://tlschs10038.github.io/
+ kr-deadlines-2027/
+CATEGORIES:지방세
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+URL:https://wetax.go.kr/tcp/loi/J030104M01.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 마감: 자동차세 2기분 납부
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
