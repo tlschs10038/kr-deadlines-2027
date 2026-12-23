@@ -267,22 +267,50 @@ test('ICS: 기간 일정은 종료일 다음 날을 배타적 DTEND로 쓴다', 
   assert.ok(one.includes('DTSTART;VALUE=DATE:20270501'));
   assert.ok(one.includes('DTEND;VALUE=DATE:20270601'));
   assert.ok(one.includes('DTSTART;VALUE=DATE:20270116') === false);
+  assert.ok(one.includes('TRIGGER;RELATED=END:-P2D'), '기간 일정 알림은 마감(DTEND) 기준이어야 한다');
+  const parsedOne = ics.parseCalendar(one)[0];
+  assert.ok(parsedOne.DESCRIPTION.includes('접수·신고 기간: 2027-05-01 ~ 2027-05-31 (마감일 2027-05-31)'), '기간을 일정 설명에 적는다');
   const car = ics.buildCalendar([eventById('local-car-annual-jan')], { dtstamp: data.generatedAt });
   assert.ok(car.includes('DTSTART;VALUE=DATE:20270116'));
   assert.ok(car.includes('DTEND;VALUE=DATE:20270202'));
 });
 
-test('ICS: VALARM은 공휴일을 제외한 일정에만 포함된다', () => {
+test('ICS: VALARM은 공휴일을 제외한 일정에만 포함되고 마감 하루 전에 울린다', () => {
   const parsed = ics.parseCalendar(read('deadlines-2027.ics'));
+  const byUid = new Map(data.events.map((e) => [e.id + '.kr-deadlines-2027@tlschs10038.github.io', e]));
+  const isoMs = (iso) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10));
   for (const ev of parsed) {
     if (ev.CATEGORIES === '공휴일') {
       assert.ok(!ev._alarms || ev._alarms.length === 0, '공휴일에 알림이 있음: ' + ev.UID);
     } else {
+      const src = byUid.get(ev.UID);
+      assert.ok(src, '알 수 없는 UID: ' + ev.UID);
       assert.equal(ev._alarms?.length, 1, '알림 누락: ' + ev.UID);
-      assert.equal(ev._alarms[0].ACTION, 'DISPLAY');
-      assert.equal(ev._alarms[0].TRIGGER, '-P1D');
+      const alarm = ev._alarms[0];
+      assert.equal(alarm.ACTION, 'DISPLAY');
+      const dtendMs = isoMs(`${ev.DTEND.slice(0, 4)}-${ev.DTEND.slice(4, 6)}-${ev.DTEND.slice(6, 8)}`);
+      let fireMs;
+      if (src.dateStart === src.dateEnd) {
+        assert.equal(alarm.TRIGGER, '-P1D');
+        assert.equal(alarm.TRIGGER_RELATED, undefined);
+        fireMs = isoMs(`${ev.DTSTART.slice(0, 4)}-${ev.DTSTART.slice(4, 6)}-${ev.DTSTART.slice(6, 8)}`) - 86400000;
+      } else {
+        // DTEND는 마감일 다음 날(배타적)이므로 RELATED=END −P2D가 마감 하루 전이 된다.
+        assert.equal(alarm.TRIGGER, '-P2D');
+        assert.equal(alarm.TRIGGER_RELATED, 'END');
+        fireMs = dtendMs - 2 * 86400000;
+      }
+      assert.equal(fireMs, isoMs(src.dateEnd) - 86400000, '알림이 마감 하루 전에 울려야 한다: ' + ev.UID);
     }
   }
+});
+
+test('ICS: validateCalendar가 알람 필드 오류를 잡는다', () => {
+  const base = ics.buildCalendar([eventById('vat-2026-q2')], { dtstamp: data.generatedAt });
+  assert.equal(ics.validateCalendar(base).ok, true);
+  assert.equal(ics.validateCalendar(base.replace('TRIGGER:-P1D\r\n', '')).ok, false, 'TRIGGER 없는 알람');
+  assert.equal(ics.validateCalendar(base.replace('TRIGGER:-P1D', 'TRIGGER;RELATED=SIDEWAYS:-P1D')).ok, false, '잘못된 RELATED 값');
+  assert.equal(ics.validateCalendar(base.replace('TRIGGER:-P1D', 'TRIGGER:nonsense')).ok, false, '잘못된 TRIGGER 형식');
 });
 
 test('ICS: 줄당 75옥텟·CRLF·헤더 필수 요소', () => {
@@ -360,7 +388,7 @@ test('법적 안전: 광고·추적 코드와 저장소 사용이 없다', () =>
 });
 
 test('필수 파일·내부 링크·교차 링크가 모두 존재한다', () => {
-  for (const file of ['index.html', 'privacy.html', 'deadlines-2027.ics', 'favicon.svg', 'robots.txt', 'sitemap.xml', 'llms.txt', 'README.md', 'assets/css/styles.css', 'assets/img/og-cover.png']) {
+  for (const file of ['index.html', 'privacy.html', '404.html', 'deadlines-2027.ics', 'favicon.svg', 'robots.txt', 'sitemap.xml', 'llms.txt', 'README.md', 'assets/css/styles.css', 'assets/img/og-cover.png']) {
     assert.ok(exists(file), 'missing ' + file);
   }
   const html = read('index.html');

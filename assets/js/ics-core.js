@@ -60,6 +60,9 @@
     var lines = [];
     lines.push('분류: ' + ev.category);
     lines.push('대상: ' + ev.target);
+    if (ev.dateStart !== ev.dateEnd) {
+      lines.push('접수·신고 기간: ' + ev.dateStart + ' ~ ' + ev.dateEnd + ' (마감일 ' + ev.dateEnd + ')');
+    }
     lines.push('할 일: ' + ev.action);
     lines.push('검증 상태: ' + ev.status);
     if (ev.note) lines.push('비고: ' + ev.note);
@@ -94,7 +97,10 @@
       lines.push('BEGIN:VALARM');
       lines.push('ACTION:DISPLAY');
       lines.push('DESCRIPTION:' + escapeText('내일 마감: ' + ev.title));
-      lines.push('TRIGGER:-P1D');
+      // Single-day events end on the deadline day: -P1D from DTSTART = the day before.
+      // Multi-day windows (e.g. 5/1~5/31) start days before the deadline, so anchor the
+      // reminder to DTEND instead: DTEND is the exclusive next day, so -P2D = deadline day - 1.
+      lines.push(ev.dateStart === ev.dateEnd ? 'TRIGGER:-P1D' : 'TRIGGER;RELATED=END:-P2D');
       lines.push('END:VALARM');
     }
     lines.push('END:VEVENT');
@@ -163,7 +169,23 @@
     var events = [];
     var current = null;
     var alarmDepth = 0;
+    var currentAlarm = null;
     var openCalendar = 0;
+    function checkAlarm(alarm, uid) {
+      if (!alarm.ACTION) errors.push('VALARM missing ACTION' + (uid ? ' in ' + uid : ''));
+      else if (['DISPLAY', 'AUDIO', 'EMAIL'].indexOf(alarm.ACTION) === -1) errors.push('Invalid VALARM ACTION: ' + alarm.ACTION);
+      if (alarm.ACTION === 'DISPLAY' && !String(alarm.DESCRIPTION || '').trim()) errors.push('DISPLAY VALARM missing DESCRIPTION');
+      if (!alarm.TRIGGER) errors.push('VALARM missing TRIGGER' + (uid ? ' in ' + uid : ''));
+      else if (!/^-?P(\d+[WDT])+(\d+H)?(\d+M)?(\d+S)?$/.test(alarm.TRIGGER) && !/^\d{8}T\d{6}Z$/.test(alarm.TRIGGER)) {
+        errors.push('Invalid VALARM TRIGGER: ' + alarm.TRIGGER);
+      }
+      if (alarm.TRIGGER_RELATED !== undefined && ['START', 'END'].indexOf(alarm.TRIGGER_RELATED) === -1) {
+        errors.push('Invalid VALARM TRIGGER RELATED: ' + alarm.TRIGGER_RELATED);
+      }
+      if (alarm.TRIGGER_RELATED === 'END' && !/^-?P/.test(alarm.TRIGGER || '')) {
+        errors.push('RELATED=END is only valid with a DURATION TRIGGER');
+      }
+    }
     lines.forEach(function (line, idx) {
       if (line === 'BEGIN:VCALENDAR') openCalendar++;
       if (line === 'END:VCALENDAR') openCalendar--;
@@ -175,16 +197,28 @@
         else events.push(current);
         current = null;
       } else if (current) {
-        if (line === 'BEGIN:VALARM') { alarmDepth++; current._alarms = (current._alarms || 0) + 1; }
-        else if (line === 'END:VALARM') { alarmDepth--; }
+        if (line === 'BEGIN:VALARM') { alarmDepth++; current._alarms = (current._alarms || 0) + 1; currentAlarm = {}; }
+        else if (line === 'END:VALARM') {
+          alarmDepth--;
+          if (currentAlarm) checkAlarm(currentAlarm, current.UID);
+          currentAlarm = null;
+        }
         else if (line.indexOf('BEGIN:') === 0 || line.indexOf('END:') === 0) {
           errors.push('Unexpected component line inside VEVENT: ' + line);
         } else {
           var colon = line.indexOf(':');
           if (colon === -1) errors.push('Malformed content line at unfolded line ' + (idx + 1) + ': ' + line);
           else {
-            var key = line.slice(0, colon).split(';')[0];
-            if (!(key in current)) current[key] = line.slice(colon + 1);
+            var head = line.slice(0, colon);
+            var key = head.split(';')[0];
+            var value = line.slice(colon + 1);
+            if (currentAlarm) {
+              if (key === 'TRIGGER') {
+                var rel = /(?:^|;)RELATED=([^;]+)/i.exec(head);
+                if (rel) currentAlarm.TRIGGER_RELATED = rel[1].toUpperCase();
+              }
+              if (!(key in currentAlarm)) currentAlarm[key] = value;
+            } else if (!(key in current)) current[key] = value;
           }
         }
       }
@@ -232,9 +266,16 @@
       else if (line.indexOf('BEGIN:') === 0 || line.indexOf('END:') === 0) { /* ignore nested */ }
       else if (line.indexOf(':') !== -1) {
         var colon = line.indexOf(':');
-        var key = line.slice(0, colon).split(';')[0];
+        var head = line.slice(0, colon);
+        var key = head.split(';')[0];
         var val = line.slice(colon + 1);
-        if (inAlarm && alarm) alarm[key] = val;
+        if (inAlarm && alarm) {
+          if (key === 'TRIGGER') {
+            var rel = /(?:^|;)RELATED=([^;]+)/i.exec(head);
+            if (rel) alarm.TRIGGER_RELATED = rel[1].toUpperCase();
+          }
+          alarm[key] = val;
+        }
         else if (current) {
           if (key === 'SUMMARY' || key === 'DESCRIPTION' || key === 'CATEGORIES' || key === 'UID' || key === 'URL' || key === 'STATUS') {
             current[key] = val;

@@ -118,7 +118,8 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:[연말정산] 조회되지 않는 의료비 신고센터 운영
 DESCRIPTION:분류: 연말정산\n대상: 간소화 자료에 의료비가 
- 누락된 근로자\n할 일: 3일간 국세청 의료비 신고센터에 
+ 누락된 근로자\n접수·신고 기간: 2027-01-15 ~ 2027-01-17 (마
+ 감일 2027-01-17)\n할 일: 3일간 국세청 의료비 신고센터에 
  누락·오류 의료비를 신고하세요.\n검증 상태: 공식 확정
  \n비고: 1월 15일부터 17일까지 운영합니다.\n공식 출처: 
  국세청 연말정산 안내 (2026.12.16.) — https://www.nts.go.kr/nts/
@@ -134,7 +135,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 조회되지 않는 의료비 신고센터 운
  영
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -256,7 +257,8 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270202
 SUMMARY:[지방세] 자동차세 1월 연납 신고·납부
 DESCRIPTION:분류: 지방세\n대상: 자동차 소유자 중 연세액 
- 일시납 희망자\n할 일: 위택스·시군구에서 2027년 연세액
+ 일시납 희망자\n접수·신고 기간: 2027-01-16 ~ 2027-02-01 (마
+ 감일 2027-02-01)\n할 일: 위택스·시군구에서 2027년 연세액
  을 한꺼번에 신고·납부하세요.\n검증 상태: 매년 통례 
  참고\n비고: 법정 납기 1월 31일(일)이 다음 날 2월 1일(월)
  로 순연됩니다. 공제율·접수 방식은 지자체 안내를 확
@@ -275,7 +277,7 @@ URL:https://wetax.go.kr/tcp/loi/J030104M01.do
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 자동차세 1월 연납 신고·납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -788,16 +790,17 @@ DTEND;VALUE=DATE:20270601
 SUMMARY:[종합소득세] 2026년 귀속 종합소득세 확정신고·납
  부
 DESCRIPTION:분류: 종합소득세\n대상: 개인사업자·프리랜서
- ·임대소득자 등 종합소득세 신고 대상\n할 일: 홈택스·
- 손택스에서 신고하고 납부하세요. 개인지방소득세는 위
- 택스에서 별도 신고·납부합니다.\n검증 상태: 공식 확정
- \n비고: 신고기간은 5월 1일부터 5월 31일까지입니다.\n공
- 식 출처: 국세청 2027년 5월 세무일정 — https://www.nts.go.kr/
- nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=05&taxYear=2027\n공식 
- 출처: 국세기본법 제5조 기한의 특례 — https://www.law.go.kr
- /LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031283871\n안내: 참고용이며 
- 최종 기한은 국세청·지자체 공고 기준입니다.\n전체 일
- 정: https://tlschs10038.github.io/kr-deadlines-2027/
+ ·임대소득자 등 종합소득세 신고 대상\n접수·신고 기간
+ : 2027-05-01 ~ 2027-05-31 (마감일 2027-05-31)\n할 일: 홈택스·손
+ 택스에서 신고하고 납부하세요. 개인지방소득세는 위택
+ 스에서 별도 신고·납부합니다.\n검증 상태: 공식 확정\n
+ 비고: 신고기간은 5월 1일부터 5월 31일까지입니다.\n공식
+  출처: 국세청 2027년 5월 세무일정 — https://www.nts.go.kr/nts
+ /ad/taxSchdul/selectList.do?mi=135747&taxMonth=05&taxYear=2027\n공식 출
+ 처: 국세기본법 제5조 기한의 특례 — https://www.law.go.kr/LS
+ W/lsLinkCommonInfo.do?lsJoLnkSeq=1031283871\n안내: 참고용이며 최
+ 종 기한은 국세청·지자체 공고 기준입니다.\n전체 일정:
+  https://tlschs10038.github.io/kr-deadlines-2027/
 CATEGORIES:종합소득세
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -807,7 +810,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 2026년 귀속 종합소득세 확정신고·납
  부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -818,16 +821,17 @@ DTEND;VALUE=DATE:20270601
 SUMMARY:[지방세] 개인지방소득세(종합소득세분) 확정신고
  ·납부
 DESCRIPTION:분류: 지방세\n대상: 종합소득세 확정신고 대상 
- 거주자\n할 일: 홈택스 종합소득세 신고 후 위택스로 이
- 어서 개인지방소득세를 별도 신고·납부하세요.\n검증 
- 상태: 매년 통례 참고\n비고: 종합소득세 신고만으로 개
- 인지방소득세 신고가 완료되는 것은 아닙니다.\n공식 출
- 처: 위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J03
- 0104M01.do\n공식 출처: 지방세법 제95조 — https://www.law.go.kr
- /LSW/lsLinkProc.do?joNo=009500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&m
- ode=11\n안내: 참고용이며 최종 기한은 국세청·지자체 공
- 고 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-dead
- lines-2027/
+ 거주자\n접수·신고 기간: 2027-05-01 ~ 2027-05-31 (마감일 2027-
+ 05-31)\n할 일: 홈택스 종합소득세 신고 후 위택스로 이어
+ 서 개인지방소득세를 별도 신고·납부하세요.\n검증 상
+ 태: 매년 통례 참고\n비고: 종합소득세 신고만으로 개인
+ 지방소득세 신고가 완료되는 것은 아닙니다.\n공식 출처
+ : 위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J03010
+ 4M01.do\n공식 출처: 지방세법 제95조 — https://www.law.go.kr/LS
+ W/lsLinkProc.do?joNo=009500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode
+ =11\n안내: 참고용이며 최종 기한은 국세청·지자체 공고 
+ 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadline
+ s-2027/
 CATEGORIES:지방세
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
@@ -836,7 +840,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 개인지방소득세(종합소득세분) 확정
  신고·납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -920,14 +924,15 @@ DTEND;VALUE=DATE:20270701
 SUMMARY:[종합소득세] 성실신고확인대상 사업자 종합소득
  세 확정신고·납부
 DESCRIPTION:분류: 종합소득세\n대상: 성실신고확인대상 개
- 인사업자\n할 일: 세무대리인의 성실신고확인서를 첨부
- 해 6월 30일까지 신고·납부하세요.\n검증 상태: 공식 확
- 정\n비고: 일반 종합소득세 신고기한보다 한 달 늦습니
- 다.\n공식 출처: 국세청 2027년 6월 세무일정 — https://www.n
- ts.go.kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=06&taxYear=2027
- \n안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
- 준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
- 027/
+ 인사업자\n접수·신고 기간: 2027-05-01 ~ 2027-06-30 (마감일 20
+ 27-06-30)\n할 일: 세무대리인의 성실신고확인서를 첨부해 
+ 6월 30일까지 신고·납부하세요.\n검증 상태: 공식 확정\n
+ 비고: 일반 종합소득세 신고기한보다 한 달 늦습니다.\n
+ 공식 출처: 국세청 2027년 6월 세무일정 — https://www.nts.go.
+ kr/nts/ad/taxSchdul/selectList.do?mi=135747&taxMonth=06&taxYear=2027\n안
+ 내: 참고용이며 최종 기한은 국세청·지자체 공고 기준
+ 입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2027
+ /
 CATEGORIES:종합소득세
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -937,7 +942,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 성실신고확인대상 사업자 종합소득
  세 확정신고·납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -948,15 +953,16 @@ DTEND;VALUE=DATE:20270701
 SUMMARY:[지방세] 성실신고확인대상자 개인지방소득세 확
  정신고·납부
 DESCRIPTION:분류: 지방세\n대상: 성실신고확인대상 개인사
- 업자\n할 일: 종합소득세 신고기한에 맞춰 개인지방소득
- 세도 신고·납부하세요.\n검증 상태: 매년 통례 참고\n비
- 고: 지자체별 신고 안내를 함께 확인하세요.\n공식 출처:
-  위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104
- M01.do\n공식 출처: 지방세법 제95조 — https://www.law.go.kr/LSW
- /lsLinkProc.do?joNo=009500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=
- 11\n안내: 참고용이며 최종 기한은 국세청·지자체 공고 
- 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadline
- s-2027/
+ 업자\n접수·신고 기간: 2027-05-01 ~ 2027-06-30 (마감일 2027-06-
+ 30)\n할 일: 종합소득세 신고기한에 맞춰 개인지방소득세
+ 도 신고·납부하세요.\n검증 상태: 매년 통례 참고\n비고:
+  지자체별 신고 안내를 함께 확인하세요.\n공식 출처: 위
+ 택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M01.
+ do\n공식 출처: 지방세법 제95조 — https://www.law.go.kr/LSW/lsL
+ inkProc.do?joNo=009500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n
+ 안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
+ 준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
+ 027/
 CATEGORIES:지방세
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
@@ -965,7 +971,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 성실신고확인대상자 개인지방소득
  세 확정신고·납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -975,15 +981,16 @@ DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270701
 SUMMARY:[지방세] 자동차세 1기분 납부
 DESCRIPTION:분류: 지방세\n대상: 6월 1일 기준 자동차 소유자
- \n할 일: 지자체 고지서로 1기분 자동차세를 납부하세요.
- \n검증 상태: 매년 통례 참고\n비고: 연세액이 10만 원 이
- 하이면 1기분에 전액 부과될 수 있습니다.\n공식 출처: 
- 위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M
- 01.do\n공식 출처: 지방세법 제128조 — https://www.law.go.kr/LSW
- /lsLinkProc.do?joNo=012800&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=
- 11\n안내: 참고용이며 최종 기한은 국세청·지자체 공고 
- 기준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadline
- s-2027/
+ \n접수·신고 기간: 2027-06-16 ~ 2027-06-30 (마감일 2027-06-30)\n
+ 할 일: 지자체 고지서로 1기분 자동차세를 납부하세요.\n
+ 검증 상태: 매년 통례 참고\n비고: 연세액이 10만 원 이하
+ 이면 1기분에 전액 부과될 수 있습니다.\n공식 출처: 위
+ 택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M01.
+ do\n공식 출처: 지방세법 제128조 — https://www.law.go.kr/LSW/ls
+ LinkProc.do?joNo=012800&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\
+ n안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
+ 준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
+ 027/
 CATEGORIES:지방세
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
@@ -991,7 +998,7 @@ URL:https://wetax.go.kr/tcp/loi/J030104M01.do
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 자동차세 1기분 납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1096,10 +1103,11 @@ DTEND;VALUE=DATE:20270803
 SUMMARY:[지방세] 재산세 1기분(주택 1/2·건축물·항공기·선
  박) 납부
 DESCRIPTION:분류: 지방세\n대상: 6월 1일 기준 주택·건축물·
- 항공기·선박 소유자\n할 일: 지자체 고지서로 1기분 재
- 산세를 납부하세요.\n검증 상태: 매년 통례 참고\n비고: 
- 법정 납기 7월 31일(토)이 8월 2일(월)로 순연됩니다. 주택
-  세액이 20만 원 이하면 조례에 따라 7월에 일괄 부과될 
+ 항공기·선박 소유자\n접수·신고 기간: 2027-07-16 ~ 2027-08-0
+ 2 (마감일 2027-08-02)\n할 일: 지자체 고지서로 1기분 재산
+ 세를 납부하세요.\n검증 상태: 매년 통례 참고\n비고: 법
+ 정 납기 7월 31일(토)이 8월 2일(월)로 순연됩니다. 주택 
+ 세액이 20만 원 이하면 조례에 따라 7월에 일괄 부과될 
  수 있습니다.\n공식 출처: 위택스 지방세 일정 안내 — ht
  tps://wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처: 지방세법 제11
  5조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=011500&lsNm=%EC%A7%8
@@ -1116,7 +1124,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 재산세 1기분(주택 1/2·건축물·항공
  기·선박) 납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1220,15 +1228,16 @@ DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270901
 SUMMARY:[지방세] 주민세 사업소분 신고·납부
 DESCRIPTION:분류: 지방세\n대상: 7월 1일 기준 사업소를 둔 
- 개인·법인 사업자\n할 일: 위택스·지자체에서 사업소분
-  주민세를 신고·납부하세요.\n검증 상태: 매년 통례 참
- 고\n비고: 지자체가 보낸 납부서대로 기한 안에 내면 신
- 고한 것으로 봅니다.\n공식 출처: 위택스 지방세 일정 안
- 내 — https://wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처: 지방
- 세법 제83조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=008300&ls
- Nm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n안내: 참고용이며 
- 최종 기한은 국세청·지자체 공고 기준입니다.\n전체 일
- 정: https://tlschs10038.github.io/kr-deadlines-2027/
+ 개인·법인 사업자\n접수·신고 기간: 2027-08-01 ~ 2027-08-31 (
+ 마감일 2027-08-31)\n할 일: 위택스·지자체에서 사업소분 
+ 주민세를 신고·납부하세요.\n검증 상태: 매년 통례 참고
+ \n비고: 지자체가 보낸 납부서대로 기한 안에 내면 신고
+ 한 것으로 봅니다.\n공식 출처: 위택스 지방세 일정 안내
+  — https://wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처: 지방세
+ 법 제83조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=008300&lsNm=
+ %EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n안내: 참고용이며 최
+ 종 기한은 국세청·지자체 공고 기준입니다.\n전체 일정:
+  https://tlschs10038.github.io/kr-deadlines-2027/
 CATEGORIES:지방세
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
@@ -1236,7 +1245,7 @@ URL:https://wetax.go.kr/tcp/loi/J030104M01.do
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 주민세 사업소분 신고·납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1246,12 +1255,13 @@ DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270901
 SUMMARY:[지방세] 주민세 개인분 납부
 DESCRIPTION:분류: 지방세\n대상: 7월 1일 기준 지자체에 주소
- 를 둔 개인(세대주 등)\n할 일: 지자체 고지서로 주민세
- 를 납부하세요.\n검증 상태: 매년 통례 참고\n비고: 지방
- 교육세가 함께 부과됩니다.\n공식 출처: 위택스 지방세 
- 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처
- : 지방세법 제79조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=0
- 07900&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n안내: 참고용
+ 를 둔 개인(세대주 등)\n접수·신고 기간: 2027-08-16 ~ 2027-08
+ -31 (마감일 2027-08-31)\n할 일: 지자체 고지서로 주민세를 
+ 납부하세요.\n검증 상태: 매년 통례 참고\n비고: 지방교
+ 육세가 함께 부과됩니다.\n공식 출처: 위택스 지방세 일
+ 정 안내 — https://wetax.go.kr/tcp/loi/J030104M01.do\n공식 출처: 
+ 지방세법 제79조 — https://www.law.go.kr/LSW/lsLinkProc.do?joNo=007
+ 900&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n안내: 참고용
  이며 최종 기한은 국세청·지자체 공고 기준입니다.\n전
  체 일정: https://tlschs10038.github.io/kr-deadlines-2027/
 CATEGORIES:지방세
@@ -1261,7 +1271,7 @@ URL:https://wetax.go.kr/tcp/loi/J030104M01.do
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 주민세 개인분 납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1386,13 +1396,14 @@ DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20271001
 SUMMARY:[지방세] 재산세 2기분(주택 1/2·토지) 납부
 DESCRIPTION:분류: 지방세\n대상: 6월 1일 기준 주택·토지 소
- 유자\n할 일: 지자체 고지서로 2기분 재산세를 납부하세
- 요.\n검증 상태: 매년 통례 참고\n비고: 주택은 연세액의 
- 나머지 1/2\, 토지는 전액을 납부합니다.\n공식 출처: 위
- 택스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M01.
- do\n공식 출처: 지방세법 제115조 — https://www.law.go.kr/LSW/ls
- LinkProc.do?joNo=011500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\
- n안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
+ 유자\n접수·신고 기간: 2027-09-16 ~ 2027-09-30 (마감일 2027-09-
+ 30)\n할 일: 지자체 고지서로 2기분 재산세를 납부하세요.
+ \n검증 상태: 매년 통례 참고\n비고: 주택은 연세액의 나
+ 머지 1/2\, 토지는 전액을 납부합니다.\n공식 출처: 위택
+ 스 지방세 일정 안내 — https://wetax.go.kr/tcp/loi/J030104M01.do\
+ n공식 출처: 지방세법 제115조 — https://www.law.go.kr/LSW/lsLin
+ kProc.do?joNo=011500&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&mode=11\n
+ 안내: 참고용이며 최종 기한은 국세청·지자체 공고 기
  준입니다.\n전체 일정: https://tlschs10038.github.io/kr-deadlines-2
  027/
 CATEGORIES:지방세
@@ -1402,7 +1413,7 @@ URL:https://wetax.go.kr/tcp/loi/J030104M01.do
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 재산세 2기분(주택 1/2·토지) 납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1669,9 +1680,10 @@ DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20280101
 SUMMARY:[지방세] 자동차세 2기분 납부
 DESCRIPTION:분류: 지방세\n대상: 12월 1일 기준 자동차 소유
- 자\n할 일: 지자체 고지서로 2기분 자동차세를 납부하세
- 요.\n검증 상태: 매년 통례 참고\n비고: 1월에 연납했거나
-  1기분에 전액 낸 경우에는 다시 부과되지 않습니다.\n공
+ 자\n접수·신고 기간: 2027-12-16 ~ 2027-12-31 (마감일 2027-12-31)
+ \n할 일: 지자체 고지서로 2기분 자동차세를 납부하세요.
+ \n검증 상태: 매년 통례 참고\n비고: 1월에 연납했거나 1
+ 기분에 전액 낸 경우에는 다시 부과되지 않습니다.\n공
  식 출처: 위택스 지방세 일정 안내 — https://wetax.go.kr/tcp/
  loi/J030104M01.do\n공식 출처: 지방세법 제128조 — https://www.l
  aw.go.kr/LSW/lsLinkProc.do?joNo=012800&lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB
@@ -1685,7 +1697,7 @@ URL:https://wetax.go.kr/tcp/loi/J030104M01.do
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:내일 마감: 자동차세 2기분 납부
-TRIGGER:-P1D
+TRIGGER;RELATED=END:-P2D
 END:VALARM
 END:VEVENT
 END:VCALENDAR

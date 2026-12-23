@@ -305,7 +305,7 @@
           <article class="export-card">
             <span class="step-no">03</span>
             <h3>알림으로 챙기기</h3>
-            <p>세무·사회보험·지방세 일정에는 하루 전 알림(VALARM, -P1D)이 들어 있습니다. 공휴일은 알림 없이 종일 일정으로만 추가됩니다.</p>
+            <p>세무·사회보험·지방세 일정에는 하루 전 알림(VALARM)이 들어 있습니다. 하루 일정은 <code>-P1D</code>, 기간 일정(예: 5.1~5.31)은 <code>TRIGGER;RELATED=END:-P2D</code>로 마감 전날에 울립니다. 공휴일은 알림 없이 종일 일정으로만 추가됩니다.</p>
           </article>
         </div>
         <p class="export-note">파일은 UTF-8·CRLF·75바이트 줄바꿈(RFC 5545)을 따릅니다. 일부 캘린더 앱은 가져온 뒤 알림 설정을 별도로 확인해야 합니다.</p>

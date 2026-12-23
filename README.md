@@ -31,7 +31,7 @@
   - `DTSTART;VALUE=DATE` / `DTEND;VALUE=DATE` 종일 이벤트(종료일은 배타적 다음 날)
   - UTF-8, CRLF, 75옥텟 이하 줄바꿈
   - `TZID` 대신 `X-WR-TIMEZONE:Asia/Seoul`과 날짜 기반 종일 이벤트 사용
-  - 세무·사회보험·지방세 일정은 하루 전 알림(`VALARM`, `-P1D`) 포함
+  - 세무·사회보험·지방세 일정은 하루 전 알림(`VALARM`) 포함 — 하루 일정은 `TRIGGER:-P1D`, 기간 일정(예: 5.1~5.31)은 `TRIGGER;RELATED=END:-P2D`(DTEND는 마감일 다음 날이므로 마감 전날에 울림), 일정 설명에 `접수·신고 기간: … (마감일 …)` 기재
 - 광고·AdSense·`ads.txt` 없음
 - `localStorage` / `sessionStorage` 미사용, 서버 전송 없음
 - 정적 `deadlines-2027.ics` 파일을 저장소 루트에 함께 배포
